@@ -43,6 +43,8 @@ kou --version
 
 With a mise-managed Python, you can instead run `python3 -m pip install koubou`. Run `kou setup-html` to prepare HTML rendering, or `kou install-skills` to add Koubou's agent skills. See the [Koubou installation guide](https://github.com/bitomule/Koubou#-installation).
 
+For laurel badges, the CLI repository includes a [Koubou layout pack](https://github.com/ciscoriordan/storescreens-cli/tree/main/examples/laurels) with the artwork used in Flex, automatic text fitting and row placement, separate badge and content offsets, and clipping and collision checks. It is a standalone rendering example; StoreScreens capture commands are unchanged.
+
 ### ASC CLI for App Store Connect
 
 [ASC CLI](https://asccli.sh/) is an optional tool for App Store Connect and screenshot uploads:
