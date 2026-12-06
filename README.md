@@ -45,6 +45,8 @@ With a mise-managed Python, you can instead run `python3 -m pip install koubou`.
 
 StoreScreens 4.2 bundles a [Koubou laurel layout pack](https://github.com/ciscoriordan/storescreens-cli/tree/main/examples/laurels) with the artwork used in Flex, automatic text fitting and row placement, separate badge and content offsets, and clipping and collision checks. Generate a starter file with `storescreens laurels --print-template > laurels.yml`, edit it, then run `storescreens laurels laurels.yml --output screenshots/laurels --render`. Koubou 0.21 or later is required for the laurel workflow; simulator setup, capture, and the MCP server work without it.
 
+In StoreScreens 4.2.1 and later, use `branch_height: content` to match the badge text, a number to set pixels, or a quoted percentage such as `"6%"` to use a share of the canvas height.
+
 ### ASC CLI for App Store Connect
 
 [ASC CLI](https://asccli.sh/) is an optional tool for App Store Connect and screenshot uploads:
