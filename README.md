@@ -47,6 +47,8 @@ StoreScreens 4.2 bundles a [Koubou laurel layout pack](https://github.com/ciscor
 
 In StoreScreens 4.2.1 and later, use `branch_height: content` to match the badge text, a number to set pixels, or a quoted percentage such as `"6%"` to use a share of the canvas height.
 
+StoreScreens 4.3 adds `slender`, `wreath`, and `sprig` alongside the original `flex` style. Use `color: gold` for flat gold and `texture: gold` for a metallic finish on the branches.
+
 ### ASC CLI for App Store Connect
 
 [ASC CLI](https://asccli.sh/) is an optional tool for App Store Connect and screenshot uploads:
